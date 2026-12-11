@@ -5,6 +5,7 @@ import Home from "./pages/Home.jsx";
 import About from "./pages/About.jsx";
 import Contact from "./pages/Contact.jsx";
 import Header from "./components/Header.jsx";
+import Categories from "./pages/Categories.jsx";
 
 function App() {
   const [cart, setCart] = useState([]);
@@ -38,6 +39,11 @@ function App() {
         <Route
           path="/contact"
           element={<Contact />}
+        />
+
+        <Route
+          path="/categories"
+          element={<Categories />}
         />
       </Routes>
     </>

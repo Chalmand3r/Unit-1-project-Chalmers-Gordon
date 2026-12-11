@@ -4,14 +4,14 @@ import logo from "../assets/InsuranceBuddy.jpeg";
 function Header() {
   return (
     <header>
-      <h1>Insurance Buddy</h1>
-      <img src={logo} alt="Insurance Buddy Logo" />
+      <h1 className="title">Insurance Buddy</h1>
+      <img className="logo" src={logo} alt="Insurance Buddy Logo" />
 
-      <nav>
+      <nav className="navbar">
         <Link to="/">Home</Link>
-        <br />
+
         <Link to="/about">About</Link>
-        <br />
+        
         <Link to="/contact">Contact</Link>
       </nav>
     </header>
