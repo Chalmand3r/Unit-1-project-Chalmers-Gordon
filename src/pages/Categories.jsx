@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import insuranceData from "../data/insuranceData.js";
 
 function Categories() {
@@ -8,9 +9,11 @@ function Categories() {
         {insuranceData.map((category) => (
           <div key={category.id} className="category-card">
             <h2 className="category-name">{category.name}</h2>
-            <p className="category-description">{category.description}</p>
-            <p className="category-coverage">{category.coverage}</p>
-            <a href={category.route} className="learn-more-link">Learn More</a>
+            <p className="category-description"><strong>Description:</strong> {category.description}</p>
+            <p className="category-coverage"><strong>Coverage:</strong> {category.coverage}</p>
+            <Link to={category.route} className="learn-more-link">
+              Learn More
+            </Link>
           </div>
         ))}
       </section>

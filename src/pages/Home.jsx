@@ -10,7 +10,7 @@ function Home() {
     <div className="home-container">
       <h1 className="home-title">Home</h1>
 
-      <h2 className="home-intro">Welcome to Insurance Buddy</h2>
+      <h2 className="home-intro">Welcome to Insurance Buddy. To learn about different types of insurance, click the button below.</h2>
 
       <Link to="/categories">
       <button className="start-btn">Start Here</button></Link>

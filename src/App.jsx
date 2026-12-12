@@ -7,6 +7,11 @@ import Contact from "./pages/Contact.jsx";
 import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
 import Categories from "./pages/Categories.jsx";
+import Health from "./pages/Health.jsx";
+import Life from "./pages/Life.jsx";
+import Vehicle from "./pages/Vehicle.jsx";
+import Property from "./pages/Property.jsx";
+import Liability from "./pages/Liability.jsx";
 
 function App() {
   const [cart, setCart] = useState([]);
@@ -46,6 +51,32 @@ function App() {
           path="/categories"
           element={<Categories />}
         />
+
+        <Route
+          path="/health"
+          element={<Health addToCart={addToCart} />}
+        />
+
+        <Route
+          path="/life"
+          element={<Life addToCart={addToCart} />}
+        />
+
+        <Route
+          path="/vehicle"
+          element={<Vehicle addToCart={addToCart} />}
+        />
+
+        <Route
+          path="/property"
+          element={<Property addToCart={addToCart} />}
+        />
+
+        <Route
+          path="/liability"
+          element={<Liability addToCart={addToCart} />}
+        />
+
       </Routes>
       <Footer />
     </>
