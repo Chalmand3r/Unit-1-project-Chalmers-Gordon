@@ -14,6 +14,7 @@ import Property from "./pages/Property.jsx";
 import Liability from "./pages/Liability.jsx";
 import Business from "./pages/Business.jsx";
 import Cart from "./pages/Cart.jsx";
+import Checkout from "./pages/Checkout.jsx";
 
 function App() {
   const [cart, setCart] = useState([]);
@@ -87,6 +88,11 @@ function App() {
         <Route
           path="/cart"
           element={<Cart cart={cart} removeFromCart={removeItem} />}
+        />
+
+        <Route
+          path="/checkout"
+          element={<Checkout cart={cart} />}
         />
       </Routes>
       <Footer />

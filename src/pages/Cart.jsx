@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function Cart({ cart, removeFromCart }) {
   return (
     <div className="cart-container">
@@ -16,6 +18,8 @@ function Cart({ cart, removeFromCart }) {
           ))}
         </ul>
       )}
+      <Link to="/checkout"><button>Continue</button></Link>
+      <Link to="/categories"><button>Add More</button></Link>
     </div>
   );
 }
