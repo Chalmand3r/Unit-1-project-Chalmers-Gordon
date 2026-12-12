@@ -1,8 +1,20 @@
+import insuranceData from "../data/insuranceData.js";
+
 function Categories() {
   return (
-    <div className="categories-container">
+    <main className="categories-container">
       <h1 className="categories-title">Types of Insurance</h1>
-      </div>
+      <section className="categories-list">
+        {insuranceData.map((category) => (
+          <div key={category.id} className="category-card">
+            <h2 className="category-name">{category.name}</h2>
+            <p className="category-description">{category.description}</p>
+            <p className="category-coverage">{category.coverage}</p>
+            <a href={category.route} className="learn-more-link">Learn More</a>
+          </div>
+        ))}
+      </section>
+      </main>
   );
 }
 

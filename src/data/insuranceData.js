@@ -1,52 +1,46 @@
-export const insuranceData = {
-    Health: [
+const insuranceData =[
         {
-            id: 1,
+            id: "health",
             name: "Health and Medical Insurance",
             description: "Provides coverage for medical expenses and health-related services.",
-            coverage: "Covers doctor visits, hospital stays, prescription medications, and preventive care."
-        }
-    ],
-    Life: [
-        {
-            id: 2,
+            coverage: "Covers doctor visits, hospital stays, prescription medications, and preventive care.",
+            route: "/health"
+        },
+{
+            id: "life",
             name: "Life and Income Protection Insurance",
             description: "Provides financial protection for your family in case of death, disability, or unemployment.",
-            coverage: "Covers death benefits, disability income, and unemployment compensation."
-        }
-    ],
-    Vehicle: [
+            coverage: "Covers death benefits, disability income, and unemployment compensation.",
+            route: "/life"
+        },
         {
-            id: 3,
+            id: "vehicle",
             name: "Auto & Vehicle Insurance",
             description: "Protects you and your vehicle from financial responsibility for damages or injuries in an accident.",
-            coverage: "Covers bodily injury, property damage, and liability."
-        }
-    ],
-    Property: [
+            coverage: "Covers bodily injury, property damage, and liability.",
+            route: "/vehicle"
+        },
         {
-            id: 4,
+            id: "property",
             name: "Home & Property Insurance",
             description: "Protects your home and belongings from damage or theft.",
-            coverage: "Covers structural damage, personal property, and liability."
-        }
-    ],
-    Liability: [
+            coverage: "Covers structural damage, personal property, and liability.",
+            route: "/property"
+        },
         {
-            id: 5,
+            id: "liability",
             name: "Personal Liability & Specialty Insurance",
             description: "Provides protection against claims of negligence, accidents, or other incidents that could result in legal action.",
-            coverage: "Covers legal defense costs, settlements, and judgments related to liability claims."
-        }
-    ],
-    Business: [
+            coverage: "Covers legal defense costs, settlements, and judgments related to liability claims.",
+            route: "/liability"
+        },
         {
-            id: 6,
+            id: "business",
             name: "Business & Commercial Insurance",
             description: "Provides coverage for businesses against risks such as property damage, liability, and business interruption.",
-            coverage: "Covers property damage, liability claims, and business interruption losses."
+            coverage: "Covers property damage, liability claims, and business interruption losses.",
+            route: "/business"
         }
-    ]
-};
+    ];
 
 export default insuranceData;
