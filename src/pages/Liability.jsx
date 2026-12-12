@@ -1,4 +1,5 @@
 import InsuranceCard from "../components/InsuranceCard.jsx";
+import { Link } from "react-router-dom";
 
 const liabilitySubcategories = [
     {
@@ -48,6 +49,7 @@ function Liability({ addToCart }) {
           />
         ))}
       </section>
+      <Link to="/cart"><button>View Cart</button></Link>
     </main>
   );
 }
