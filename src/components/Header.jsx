@@ -3,7 +3,7 @@ import logo from "../assets/InsuranceBuddy.jpeg";
 
 function Header() {
   return (
-    <header>
+    <header className="header">
       <h1 className="title">Insurance Buddy</h1>
       <img className="logo" src={logo} alt="Insurance Buddy Logo" />
 
@@ -11,7 +11,7 @@ function Header() {
         <Link to="/">Home</Link>
 
         <Link to="/about">About</Link>
-        
+
         <Link to="/contact">Contact</Link>
       </nav>
     </header>

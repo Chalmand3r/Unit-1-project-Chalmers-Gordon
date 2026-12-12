@@ -4,7 +4,7 @@ import Home from './Home.jsx';
 function About() {
     return (
    <>
-    <div>
+    <div className="about-container">
   <h1>About</h1>
 
   <h2>Who We Are</h2>
