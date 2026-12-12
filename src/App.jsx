@@ -12,6 +12,7 @@ import Life from "./pages/Life.jsx";
 import Vehicle from "./pages/Vehicle.jsx";
 import Property from "./pages/Property.jsx";
 import Liability from "./pages/Liability.jsx";
+import Business from "./pages/Business.jsx";
 
 function App() {
   const [cart, setCart] = useState([]);
@@ -75,6 +76,11 @@ function App() {
         <Route
           path="/liability"
           element={<Liability addToCart={addToCart} />}
+        />
+
+        <Route
+          path="/business"
+          element={<Business addToCart={addToCart} />}
         />
 
       </Routes>
