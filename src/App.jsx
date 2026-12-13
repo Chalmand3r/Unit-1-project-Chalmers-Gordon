@@ -22,7 +22,6 @@ function App() {
   function addToCart(item) {
     const itemExists = cart.some((cartItem) => cartItem.id === item.id);
     if (itemExists) {
-      alert("This item is already in your cart.");
       return;
     }
     setCart([...cart, item]);

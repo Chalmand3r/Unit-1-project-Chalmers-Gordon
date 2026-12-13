@@ -1,6 +1,3 @@
-import { Link } from 'react-router-dom';
-import Home from './Home.jsx';
-
 function About() {
     return (
    <>

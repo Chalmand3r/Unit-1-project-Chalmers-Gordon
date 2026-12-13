@@ -22,7 +22,7 @@ function Cart({ cart, removeFromCart }) {
         <p>Total Items: {cart.length}</p>
       )}
       <Link to="/checkout"><button>Continue</button></Link>
-      <Link to="/categories"><button>Add More</button></Link>
+      <Link to="/categories"><button>Add Items</button></Link>
     </div>
   );
 }

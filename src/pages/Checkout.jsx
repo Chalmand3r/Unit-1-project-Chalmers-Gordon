@@ -1,16 +1,8 @@
 import { useState } from "react";
+import { Link } from "react-router";
 
 function Checkout({ cart }) {
-if (cart.length === 0) {
-    return (
-      <main className="checkout-container">
-        <h1>Checkout</h1>
-        <p>Your cart is empty. Please add items to continue.</p>
-      </main>
-    );
-  }
-
-  const [formData, setFormData] = useState({
+    const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
     phone: "",
@@ -20,6 +12,16 @@ if (cart.length === 0) {
 
 const [submitted, setSubmitted] = useState(false);
 const [error, setError] = useState("");
+
+if (cart.length === 0) {
+    return (
+      <main className="checkout-container">
+        <h1>Checkout</h1>
+        <p>Your cart is empty. Please add items to continue.</p>
+        <Link to="/categories"><button>Add Items</button></Link>
+      </main>
+    );
+  }
 
 function handleChange(event) {
     setFormData({
