@@ -1,6 +1,15 @@
 import { useState } from "react";
 
-function Checkout() {
+function Checkout({ cart }) {
+if (cart.length === 0) {
+    return (
+      <main className="checkout-container">
+        <h1>Checkout</h1>
+        <p>Your cart is empty. Please add items to continue.</p>
+      </main>
+    );
+  }
+
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -9,6 +18,9 @@ function Checkout() {
     address: "",
 });
 
+const [submitted, setSubmitted] = useState(false);
+const [error, setError] = useState("");
+
 function handleChange(event) {
     setFormData({
       ...formData,
@@ -16,17 +28,21 @@ function handleChange(event) {
     });
   }
 
-const [submitted, setSubmitted] = useState(false);
-
   function handleSubmit(event) {
   event.preventDefault();
-  setSubmitted(true);
+  
+  if (!formData.firstName || !formData.lastName || !formData.phone || !formData.email || !formData.address) {
+    setError("Please fill in all required fields.");
+    setSubmitted(false)
+    return;
+  }
+    setError("");
+    setSubmitted(true);
   }
   
-
   return (
     <main className="checkout-container">
-      <h1>Enter YourContact Information</h1>
+      <h1>Enter Your Contact Information</h1>
 
       <form onSubmit={handleSubmit}>
         <input
@@ -73,6 +89,13 @@ const [submitted, setSubmitted] = useState(false);
           Submit
         </button>
       </form>
+
+      {error && (
+        <p className="error-message">
+          Please fill in all required fields.
+        </p>
+      )}
+
       {submitted && (
   <p className="success-message">
     Information submitted successfully!

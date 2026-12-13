@@ -52,7 +52,7 @@ function Business({ addToCart }) {
             key={subcategory.id}
             insurance={subcategory}
             onAdd={addToCart}
-          />
+          /> 
         ))}
       </section>
       <Link to="/cart"><button>View Cart</button></Link>

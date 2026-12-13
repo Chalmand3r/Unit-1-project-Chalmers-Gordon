@@ -18,6 +18,9 @@ function Cart({ cart, removeFromCart }) {
           ))}
         </ul>
       )}
+      {cart.length > 0 && (
+        <p>Total Items: {cart.length}</p>
+      )}
       <Link to="/checkout"><button>Continue</button></Link>
       <Link to="/categories"><button>Add More</button></Link>
     </div>
