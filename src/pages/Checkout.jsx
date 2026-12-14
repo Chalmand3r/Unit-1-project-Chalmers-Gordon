@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router";
+import "../css/checkout.css";
 
 function Checkout({ cart }) {
     const [formData, setFormData] = useState({

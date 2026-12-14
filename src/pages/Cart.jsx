@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import "../css/cart.css";
 
 function Cart({ cart, removeFromCart }) {
   return (
