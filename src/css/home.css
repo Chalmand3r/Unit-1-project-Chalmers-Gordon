@@ -1,0 +1,100 @@
+/* Home page */
+
+.home-container {
+  min-height: 100vh;
+
+  background-image: url("../assets/Insurance-Background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  margin: 0;
+}
+
+/* Home */
+.home-title {
+  text-align: center;
+
+  margin-top: 1rem;
+
+  font-size: clamp(2rem, 5vw, 4rem);
+
+  color: black;
+}
+
+/* Welcome message*/
+.home-intro {
+  flex: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  max-width: 900px;
+
+  margin: 0 auto;
+
+  padding: 0 1rem;
+
+  font-size: clamp(1.2rem, 2vw, 2rem);
+
+  line-height: 1.5;
+
+  color: black;
+}
+
+/* Start Button*/
+.start-btn {
+  display: block;
+
+  width: 80%;
+  max-width: 500px;
+
+  margin: 2rem auto;
+
+  padding: 1rem;
+
+  background-color: #d3d3d3;
+
+  color: black;
+
+  font-size: 1.25rem;
+  font-weight: bold;
+
+  border: 1px solid #666;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  background-color: #7e7e7e;
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+  .home-title {
+    font-size: 2rem;
+  }
+
+  .home-intro {
+    font-size: 1.1rem;
+    max-width: 100%;
+  }
+
+  .start-btn {
+    width: 100%;
+    max-width: 350px;
+  }
+}

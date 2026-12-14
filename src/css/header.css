@@ -1,0 +1,70 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 1rem 2rem;
+
+    background-color:white
+}
+
+/* Logo */
+.logo {
+    width: 200px;
+    height: auto;
+object-fit: contain;}
+
+/* Title */
+.title {
+  flex: 1;
+
+  text-align: center;
+
+  font-size: clamp(2rem, 4vw, 3rem);
+
+  margin: 0;
+  
+  color: black;
+} 
+
+/* Navbar */ 
+.navbar {
+    display: flex;
+    gap: 1rem;
+    color: blue;
+    font-size: larger;
+}
+
+.navbar a:hover {
+    transform: scale(1.5);
+    color: blueviolet;
+}
+
+/* Mobile */
+
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+
+    gap: 1rem;
+
+    text-align: center;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .navbar {
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 1rem;
+  }
+
+  .logo {
+    width: 60px;
+  }
+}
