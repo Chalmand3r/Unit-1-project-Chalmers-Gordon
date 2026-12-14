@@ -22,7 +22,7 @@
 .cart-container ul {
     max-width: 1200px;
     width: 100%;
-    margin-bottom: 0 auto 2rem auto;
+    margin: 0 auto 2rem auto;
     color: black;
 }
 
@@ -55,6 +55,7 @@
 
 .cart-container li button:hover {
     background-color: gray;
+    cursor: pointer;
 }
 
 
@@ -81,6 +82,7 @@
 
 .cart-container > a button:hover {
     background-color: gray;
+    cursor: pointer;
 }
 
 
@@ -92,7 +94,6 @@
 }
 
 /*mobile*/
-
 @media (max-width: 768px) {
     .cart-container {
         padding: 1rem;

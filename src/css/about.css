@@ -57,7 +57,7 @@
     margin-bottom: 1.5rem;
   }
 
-  about-container p {
+  .about-container p {
     max-width: 100%;
     font-size: 1rem;
     line-height: 1.5;
