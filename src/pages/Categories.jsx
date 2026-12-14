@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import insuranceData from "../data/insuranceData.js";
+import "../css/categories.css";
 
 function Categories() {
   return (
