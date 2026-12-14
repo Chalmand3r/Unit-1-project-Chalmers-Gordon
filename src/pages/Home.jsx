@@ -8,8 +8,8 @@ function Home() {
 
       <p className="home-intro">Welcome to Insurance Buddy. To learn about different types of insurance, click the button below.</p>
 
-      <Link to="/categories">
-      <button className="start-btn">Start Here</button></Link>
+      <Link to="/categories" className="start-btn">
+      <button >Start Here</button></Link>
     </div>
   );
 }

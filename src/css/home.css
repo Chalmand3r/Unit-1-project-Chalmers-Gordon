@@ -53,6 +53,7 @@ body {
 /* Start Button*/
 .start-btn {
   display: block;
+  text-align: center;
 
   width: 80%;
   max-width: 500px;
@@ -61,7 +62,7 @@ body {
 
   padding: 1rem;
 
-  background-color: #d3d3d3;
+  background-color: white;
 
   color: black;
 
@@ -78,7 +79,7 @@ body {
 }
 
 .start-btn:hover {
-  background-color: #7e7e7e;
+  background-color: gray;
 }
 
 

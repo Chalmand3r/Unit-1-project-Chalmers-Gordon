@@ -1,9 +1,11 @@
 /* Categories page */
 .categories-container {
+    min-height: 100vh;
     background-image: url("../assets/Insurance-Background.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    padding: 2rem;
 }
 
 /* Page title */
@@ -21,40 +23,42 @@
 
 .categories-list {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 2rem;
 }
 
 .category-card {
-  background-color: white;
-
+ background-color: white;
+  border: 1px solid black;
   border-radius: 8px;
-
-  padding: 1rem;
-  margin-bottom: 1rem;
-
-  transition: transform 0.5s ease;
-
+  padding: 2rem;
   display: flex;
   flex-direction: column;
+  transition: transform 0.3s ease;
+  min-height: 350px;
 }
 
 .category-card:hover {
-    transform: scale(1.5);
+    transform: scale(1.1);
 }
 
-.category-name 
+.category-name {
+    text-align: center;
+}
+
 .category-description,
 .category-coverage{
-    text-align: center;
+    text-align: left;
     color: black;
     margin-bottom: 1rem;
 ;
 }
 
 .learn-more-link {
+    margin-top: auto;
     text-align: center;
     color: blue;
+    font-weight: bold;
 }
 
 /* Mobile */
