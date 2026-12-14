@@ -2,7 +2,7 @@ import InsuranceCard from "../components/InsuranceCard.jsx";
 import { Link } from "react-router-dom";
 import "../css/subcategory.css";
 
-const liabilitySubcategories = [
+const liabilitySubcategories = [ //an array of objects for all liability subcagegories
     {
         id: "catastrophic",
         type: "Liability",
@@ -55,17 +55,17 @@ const liabilitySubcategories = [
     },
 ];
 
-function Liability({ addToCart }) {
+function Liability({ addToCart }) { // create liability component and receive addToCart function as prop from parent component
   return (
     <main className="liability-container">
       <h1 className="title">Liability Insurance</h1>
 
       <section className="liability-list">
-        {liabilitySubcategories.map((subcategory) => (
-          <InsuranceCard
-            key={subcategory.id}
-            insurance={subcategory}
-            onAdd={addToCart}
+        {liabilitySubcategories.map((subcategory) => ( //loop through liabilitySubcategories array and creates InsuranceCard component for each subcategory
+          <InsuranceCard //child component of Liability
+            key={subcategory.id} //cards get unique key
+            insurance={subcategory} //passes subcategory object to insuranceCard through insurance prop
+            onAdd={addToCart} //passes addToCart function to InsuranceCard through onAdd prop
           />
         ))}
       </section>

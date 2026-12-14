@@ -1,3 +1,5 @@
+//an array of multiple insuranceData objects. Broad categories of all main insurance types identified by ID, name, desctiption, coverage and route to categories page.
+
 const insuranceData =[
         {
             id: "health",

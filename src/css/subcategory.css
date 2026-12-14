@@ -101,10 +101,43 @@
   background-color: gray;
 }
 
+/* Tablet */
+@media (max-width: 1024px) {
+  .health-container,
+  .business-container,
+  .vehicle-container,
+  .life-container,
+  .property-container,
+  .liability-container {
+    padding: 1.5rem;
+  }
 
+  .health-list,
+  .business-list,
+  .liability-list,
+  .life-list,
+  .property-list,
+  .vehicle-list {
+    gap: 2rem;
+  }
+
+  .insurance-card {
+    width: 350px;
+    padding: 1.5rem;
+  }
+
+  .name {
+    font-size: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .cart-btn {
+    max-width: 450px;
+    padding: 1.5rem;
+  }
+}
 
 /* Mobile */
-
 @media (max-width: 768px) {
   .health-container,
   .business-container,

@@ -1,6 +1,6 @@
 import "../css/about.css";
 
-function About() {
+function About() { //creates about component that can be used across multiple other files to access the about page
     return (
     <div className="about-container">
   <h1>About</h1>

@@ -2,7 +2,7 @@ import InsuranceCard from "../components/InsuranceCard.jsx";
 import { Link } from "react-router-dom";
 import "../css/subcategory.css";
 
-const businessSubcategories = [
+const businessSubcategories = [ //an array of objects for all business subcagegories
     {
         id: "core",
         type: "Business",
@@ -67,21 +67,21 @@ const businessSubcategories = [
     },
 ];
 
-function Business({ addToCart }) {
+function Business({ addToCart }) { // create business component and receive addToCart function as prop from parent component
   return (
     <main className="business-container">
       <h1 className="title">Business Insurance</h1>
 
       <section className="business-list">
-        {businessSubcategories.map((subcategory) => (
-          <InsuranceCard
-            key={subcategory.id}
-            insurance={subcategory}
-            onAdd={addToCart}
+        {businessSubcategories.map((subcategory) => ( //loop through businessSubcategories array and creates InsuranceCard component for each subcategory
+          <InsuranceCard //child component of business
+            key={subcategory.id} //cards get unique key
+            insurance={subcategory} //passes subcategory object to insuranceCard through insurance prop
+            onAdd={addToCart} //passes addToCart function to InsuranceCard through onAdd prop
           /> 
         ))}
       </section>
-      <Link to="/cart" className="cart-btn"><button>View Cart</button></Link>
+      <Link to="/cart" className="cart-btn"><button>View Cart</button></Link> //navigation to cart page
     </main>
   );
 }

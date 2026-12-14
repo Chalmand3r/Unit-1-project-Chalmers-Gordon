@@ -1,6 +1,6 @@
 import "../css/subcategory.css";
 
-function InsuranceCard({ insurance, onAdd }) {
+function InsuranceCard({ insurance, onAdd }) { //child component able to pull props from parent //when clicked it calls onAdd function to add insurance object
   return (
     <div className="insurance-card">
       <h2 className="name">{insurance.name}</h2>
