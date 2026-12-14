@@ -1,0 +1,83 @@
+/* Categories page */
+.categories-container {
+    min-height: 100vh;
+    background-image: url("../assets/Insurance-Background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 2rem;
+}
+
+/* Page title */
+.categories-title {
+  text-align: center;
+
+  font-size: clamp(2rem, 5vw, 3.5rem);
+
+  margin-bottom: 2rem;
+
+  color: black;
+}
+
+/*Category Cards */
+
+.categories-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.category-card {
+ background-color: white;
+  border: 1px solid black;
+  border-radius: 8px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+  min-height: 350px;
+}
+
+.category-card:hover {
+    transform: scale(1.1);
+}
+
+.category-name {
+    text-align: center;
+}
+
+.category-description,
+.category-coverage{
+    text-align: left;
+    color: black;
+    margin-bottom: 1rem;
+}
+
+.learn-more-link {
+    margin-top: auto;
+    text-align: center;
+    color: blue;
+    font-weight: bold;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .categories-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .categories-container {
+    padding: 1rem;
+  }
+
+  .categories-list {
+    grid-template-columns: 1fr;
+  }
+
+  .category-card:hover {
+    transform: none;
+  }
+}

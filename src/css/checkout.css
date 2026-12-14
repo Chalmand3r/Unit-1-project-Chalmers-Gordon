@@ -1,0 +1,161 @@
+/*checkout page*/
+
+.checkout-container {
+    min-height: 100vh;
+
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.checkout-container h1 {
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: clamp(2rem, 5vw, 3rem);
+    color: black;
+}
+
+/*form info*/
+
+.checkout-container form {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    max-width: 400px;
+
+    margin: 0 auto;
+    gap: 1rem;
+    
+}
+
+.checkout-container input {
+    padding: 1rem;
+    font-size: 1rem;
+
+    border: 1px solid black;
+    border-radius: 8px;
+
+    background-color: white;
+}
+
+/*submit button*/
+
+.checkout-container button[type="submit"]{
+    margin: 1rem auto 0 auto;
+
+    width: 60%;
+    max-width: 500px;
+
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px;
+    
+}
+
+.checkout-container button[type="submit"]:hover {
+    background-color: gray;
+    cursor: pointer;
+}
+
+/*error*/
+.error-message {
+    text-align: center;
+    color: red;
+    font-weight: bold;
+    margin-top: 2rem;
+}
+
+/*success*/
+.success-message {
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    margin-top: 2rem;
+}
+
+/*empty cart*/
+.checkout-container p {
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    margin-top: 2rem;
+}
+
+/*add items button*/
+.checkout-container > a {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.checkout-container > a button {
+    width: 60%;
+    max-width: 500px;
+
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px;
+}
+
+.checkout-container > a button:hover {
+    background-color: gray;
+    cursor: pointer;
+}
+
+/*mobile*/
+
+@media (max-width: 768px) {
+    .checkout-container {
+        padding: 1rem;
+  }
+
+  .checkout-container h1 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .checkout-container form {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .checkout-container input {
+    width: 100%;
+
+    padding: 0.75rem;
+
+    font-size: 1rem;
+  }
+
+  .checkout-container button[type="submit"] {
+    width: 100%;
+    max-width: 350px;
+
+    margin: 1rem auto 0 auto;
+  }
+
+  .checkout-container > p {
+    font-size: 1rem;
+
+    margin-top: 1.5rem;
+  }
+
+  .checkout-container > a {
+    width: 100%;
+
+    justify-content: center;
+  }
+
+  .checkout-container > a button {
+    width: 100%;
+    max-width: 350px;
+  }
+}

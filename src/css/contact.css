@@ -1,0 +1,103 @@
+/* Contact page */
+
+.contact-container {
+    min-height: 100vh;
+    
+    background-image: url("../assets/Insurance-Background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    padding: 2rem;
+    
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+
+/*Contact info*/
+.contact-container h1 {
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: bold;
+}
+
+.contact-container h2 {
+    margin-top: 15rem;
+    margin-bottom: -10rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+.contact-container p {
+    max-width: 900px;
+    margin: auto;
+    margin-bottom: 3rem;
+    line-height: 1.5;
+    font-size: 1.5rem;
+    color: black;
+}
+
+.contact-list {
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px;
+
+    max-width: 800px;
+    width: 100%;
+    margin: auto;
+    padding: 2rem;
+}
+
+.contact-list li {
+    padding: 1rem;
+    font-size: large;
+    font-weight: bold;
+}
+
+
+/*mobile*/
+@media (max-width: 768px) {
+  .contact-container {
+    padding: 1rem;
+  }
+
+  .contact-container h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .contact-container h2 {
+    margin-top: 3rem;
+    margin-bottom: -3rem;
+    font-size: 1.5rem;
+  }
+
+  .contact-container p {
+    max-width: 100%;
+    margin-bottom: 2rem;
+
+    font-size: 1rem;
+    line-height: 1.6;
+
+    padding: 0 0.5rem;
+  }
+
+  .contact-list {
+    width: 100%;
+    max-width: 100%;
+
+    padding: 1rem;
+    margin: auto;
+  }
+
+  .contact-list li {
+    font-size: 1rem;
+
+    padding: 0.75rem;
+
+    word-break: break-word;
+  }
+}

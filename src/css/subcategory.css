@@ -1,0 +1,198 @@
+/*subcategory background*/
+
+.health-container,
+.business-container,
+.vehicle-container,
+.life-container,
+.property-container,
+.liability-container{
+    min-height: 100vh;
+    background-image: url("../assets/Insurance-Background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 2rem;
+    
+
+}
+
+/*subcategory cards*/
+.health-list,
+.business-list,
+.liability-list,
+.life-list,
+.property-list,
+.vehicle-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 3rem;
+    margin: auto;
+}
+
+.insurance-card{
+    white-space: pre-line;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 1rem;
+    min-height: 500px;
+    width: 400px;
+}
+
+.insurance-card:hover {
+    transform: scale(1.1);
+    transition: transform 0.5s ease;
+}
+
+.name {
+   text-align: center;
+   font-size: clamp(1rem, 5vw, 2rem);
+   color: black;
+   margin-bottom: 2rem;
+}
+
+.insurance-card p {
+    line-height: 1.25;
+}
+
+.insurance-card button {
+    margin-top: auto;
+    padding: 1rem;
+    font-size: 1rem;
+    color: black;
+}
+
+
+/*cart button*/
+.cart-btn {
+    text-align: center;
+
+    display: flex;
+    justify-content: center;
+    
+    width: 80%;
+    max-width: 500px;
+    
+    margin: 2rem auto;
+    
+    padding: 2rem;
+    
+    background-color: white;
+    color: black;
+    
+    font-size: 1rem;
+    font-weight: bold;
+
+    border: 1px solid black;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.cart-btn:hover {
+  background-color: gray;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .health-container,
+  .business-container,
+  .vehicle-container,
+  .life-container,
+  .property-container,
+  .liability-container {
+    padding: 1.5rem;
+  }
+
+  .health-list,
+  .business-list,
+  .liability-list,
+  .life-list,
+  .property-list,
+  .vehicle-list {
+    gap: 2rem;
+  }
+
+  .insurance-card {
+    width: 350px;
+    padding: 1.5rem;
+  }
+
+  .name {
+    font-size: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .cart-btn {
+    max-width: 450px;
+    padding: 1.5rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .health-container,
+  .business-container,
+  .vehicle-container,
+  .life-container,
+  .property-container,
+  .liability-container {
+    padding: 1rem;
+  }
+
+  .health-list,
+  .business-list,
+  .liability-list,
+  .life-list,
+  .property-list,
+  .vehicle-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 1rem;
+  }
+
+  .insurance-card {
+    width:100%;
+    max-width: 400px;
+
+    min-height: auto;
+
+    padding: 1rem;
+  }
+
+  .insurance-card:hover {
+    transform: none;
+  }
+.name {
+    font-size: 1.5rem;
+
+    margin-bottom: 1rem;
+  }
+
+  .insurance-card p {
+    line-height: 1.4;
+  }
+
+  .insurance-card button {
+    width: 100%;
+  }
+
+  .cart-btn {
+    width: 100%;
+    max-width: 350px;
+
+    padding: 1rem;
+
+    margin: 2rem auto;
+  }
+}

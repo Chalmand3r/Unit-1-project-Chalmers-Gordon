@@ -1,0 +1,12 @@
+/* Navbar */ 
+.navbar {
+    display: flex;
+    gap: 1rem;
+    color: blue;
+    font-size: larger;
+}
+
+.navbar a:hover {
+    transform: scale(1.5);
+    color: blueviolet;
+}
